@@ -17,7 +17,7 @@ Search universities by country using the Hipolabs Universities API. Built with H
 - Axios
 - Hipolabs Universities API
 
-##  API Used
+##  API Used:-
 
 Hipolabs Universities API
 
